@@ -108,7 +108,7 @@ footer{
     color: white;
 }
 /*ADAPTACION MOBILE*/
-@media (max-width: 580px){
+@media (max-width: 768px){
     nav{
         font-size: 0.85rem;
     }
